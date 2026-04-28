@@ -62,12 +62,18 @@
                     <page string="Accounting" name="invoicing" groups="account.group_account_readonly">
                         <group name="properties" groups="account.group_account_readonly">
                             <group string="Receivables">
+                            
                                 <field name="property_account_income_id"
-                                    groups="account.group_account_readonly"/>
+                                    groups="account.group_account_readonly"
+                                    required="1"/>
+                                    
                             </group>
                             <group string="Payables" name="payables">
+                            
                                 <field name="property_account_expense_id"
-                                    groups="account.group_account_readonly"/>
+                                    groups="account.group_account_readonly"
+                                    required="1"/>
+                                    
                             </group>
                         </group>
                         <group name="accounting" groups="account.group_account_readonly,account.group_account_invoice"/>
